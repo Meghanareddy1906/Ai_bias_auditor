@@ -2,7 +2,6 @@ streamlit
 pandas
 numpy
 scikit-learn
-fairlearn
 shap
 matplotlib
 seaborn
